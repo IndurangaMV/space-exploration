@@ -25,14 +25,34 @@ const DEFAULT_XML = `<?xml version="1.0" encoding="UTF-8"?>
 <spaceExploration>
   <projects>
     <project id="proj-1" theme="0">
-      <title>Apollo Moon Landing Simulation</title>
+      <title>Teshan 01 whatsapp</title>
       <description>An interactive 3D lunar mission built in PlayCanvas. Begin in deep space approach, execute Lunar Orbit Insertion burns to enter a stable orbit, align with the glowing surface landing beacon, and pilot the Apollo Lunar Module through low-gravity cratered terrain using 6-DOF thrusters, cockpit camera toggle, and live flight telemetry.</description>
-      <link>https://playcanv.as/p/apollo-moon-landing/</link>
+      <link>https://web.whatsapp.com/</link>
     </project>
     <project id="proj-2" theme="1">
-      <title>Mars Entry, Descent &amp; Rover Exploration</title>
+      <title>Teshan 02 youtube</title>
       <description>A multi-stage Martian VR-ready simulation developed in PlayCanvas. Control orbital velocity to capture the atmospheric entry corridor above the landing zone, manage retro-thrust and perpendicular lateral alignment with dual simultaneous chase and belly cameras, and deploy the surface rover to explore the outpost and collect science samples.</description>
-      <link>https://playcanv.as/p/mars-edl-rover/</link>
+      <link>https://www.youtube.com/</link>
+    </project>
+    <project id="proj-3" theme="2">
+      <title>Teshan 03 facebook</title>
+      <description>An interactive 3D lunar mission built in PlayCanvas. Begin in deep space approach, execute Lunar Orbit Insertion burns to enter a stable orbit, align with the glowing surface landing beacon, and pilot the Apollo Lunar Module through low-gravity cratered terrain using 6-DOF thrusters, cockpit camera toggle, and live flight telemetry.</description>
+      <link>https://www.facebook.com/</link>
+    </project>
+    <project id="proj-4" theme="3">
+      <title>Teshan 04 ---</title>
+      <description>A multi-stage Martian VR-ready simulation developed in PlayCanvas. Control orbital velocity to capture the atmospheric entry corridor above the landing zone, manage retro-thrust and perpendicular lateral alignment with dual simultaneous chase and belly cameras, and deploy the surface rover to explore the outpost and collect science samples.</description>
+      <link>https://youtu.be/LbxW0ku6MEg?si=-LCGXpL_olm9WbJF</link>
+    </project>    
+    <project id="proj-5" theme="4">
+      <title>Apollo Marse Landing Simulation</title>
+      <description>An interactive 3D lunar mission built in PlayCanvas. Begin in deep space approach, execute Lunar Orbit Insertion burns to enter a stable orbit, align with the glowing surface landing beacon, and pilot the Apollo Lunar Module through low-gravity cratered terrain using 6-DOF thrusters, cockpit camera toggle, and live flight telemetry.</description>
+      <link>https://playcanv.as/p/CvRudg6j/</link>
+    </project>
+    <project id="proj-6" theme="5">
+      <title>Mars Exploration With a Rover</title>
+      <description>A multi-stage Martian VR-ready simulation developed in PlayCanvas. Control orbital velocity to capture the atmospheric entry corridor above the landing zone, manage retro-thrust and perpendicular lateral alignment with dual simultaneous chase and belly cameras, and deploy the surface rover to explore the outpost and collect science samples.</description>
+      <link>https://playcanv.as/p/G1gpLBRX/</link>
     </project>
   </projects>
   <developers>
@@ -57,8 +77,8 @@ const DEFAULT_XML = `<?xml version="1.0" encoding="UTF-8"?>
       <studentNumber>EC/2022/031</studentNumber>
     </member>
     <member>
-      <name>Nisidu</name>
-      <studentNumber>EC/2022/001</studentNumber>
+      <name>N.N.Rubasinghe</name>
+      <studentNumber>EC/2022/022</studentNumber>
     </member>
     <member>
       <name>Induwara W.L.D.T</name>
