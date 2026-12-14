@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Exploration | Missions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="starfield"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      <span class="brand-icon">✦</span>
+      <span>Space Exploration</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="add-project.html">Add Project</a>
+      <a href="team.html">Development Team</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Home List View -->
+    <section id="homeView">
+      <div class="hero">
+        <span class="badge">Interactive 3D &amp; VR Simulations</span>
+        <h1>Explore the Frontier of Space</h1>
+        <p>
+          Step inside interactive 3D space missions powered by PlayCanvas. Experience lunar orbital insertion,
+          precision Moon landings, Martian atmospheric entry, and surface rover expeditions.
+        </p>
+      </div>
+
+      <div class="section-header">
+        <h2>Available Missions</h2>
+        <a href="add-project.html" class="btn btn-outline">+ Submit Mission</a>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid"></div>
+    </section>
+
+    <!-- Project Details View (Loaded when a mission button is clicked) -->
+    <section id="projectDetailView" class="hidden">
+      <button id="backToHomeBtn" class="btn btn-outline back-btn">← Back to Missions</button>
+      <div class="detail-card">
+        <div class="detail-banner" id="detailBanner"></div>
+        <div class="detail-body">
+          <span class="badge">Mission Briefing</span>
+          <h1 id="detailTitle"></h1>
+          <p id="detailDescription" class="detail-description"></p>
+          <div class="detail-actions">
+            <a id="launchProjectLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              Go to Project ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Space Exploration — Emerging Technology Project</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
