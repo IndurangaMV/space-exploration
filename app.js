@@ -53,16 +53,16 @@ const DEFAULT_XML = `<?xml version="1.0" encoding="UTF-8"?>
       <studentNumber>EC/2022/001</studentNumber>
     </member>
     <member>
-      <name>Maleesh</name>
-      <studentNumber>EC/2022/001</studentNumber>
+      <name>W.M.M.S Wanninayake</name>
+      <studentNumber>EC/2022/031</studentNumber>
     </member>
     <member>
       <name>Nisidu</name>
       <studentNumber>EC/2022/001</studentNumber>
     </member>
     <member>
-      <name>Dasun</name>
-      <studentNumber>EC/2022/001</studentNumber>
+      <name>Induwara W.L.D.T</name>
+      <studentNumber>EC/2022/003</studentNumber>
     </member>
   </developers>
 </spaceExploration>`;
