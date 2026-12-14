@@ -37,32 +37,32 @@ const DEFAULT_XML = `<?xml version="1.0" encoding="UTF-8"?>
   </projects>
   <developers>
     <member>
-      <name>Kasun Perera</name>
-      <studentNumber>SE/2022/001</studentNumber>
+      <name>Vimukthi M. Induranga</name>
+      <studentNumber>EC/2022/047</studentNumber>
     </member>
     <member>
-      <name>Nimali Silva</name>
-      <studentNumber>SE/2022/002</studentNumber>
+      <name>U.T.T. Silva</name>
+      <studentNumber>EC/2022/032</studentNumber>
     </member>
     <member>
-      <name>Tharindu Jayawardena</name>
-      <studentNumber>SE/2022/003</studentNumber>
+      <name>A.M.Sineth Adhikari</name>
+      <studentNumber>EC/2022/038</studentNumber>
     </member>
     <member>
-      <name>Dilani Fernando</name>
-      <studentNumber>SE/2022/004</studentNumber>
+      <name>N. Gihan Pasindu</name>
+      <studentNumber>EC/2022/001</studentNumber>
     </member>
     <member>
-      <name>Chamath Bandara</name>
-      <studentNumber>SE/2022/005</studentNumber>
+      <name>Maleesh</name>
+      <studentNumber>EC/2022/001</studentNumber>
     </member>
     <member>
-      <name>Sachini Wickramasinghe</name>
-      <studentNumber>SE/2022/006</studentNumber>
+      <name>Nisidu</name>
+      <studentNumber>EC/2022/001</studentNumber>
     </member>
     <member>
-      <name>Ravindu Kumara</name>
-      <studentNumber>SE/2022/007</studentNumber>
+      <name>Dasun</name>
+      <studentNumber>EC/2022/001</studentNumber>
     </member>
   </developers>
 </spaceExploration>`;
